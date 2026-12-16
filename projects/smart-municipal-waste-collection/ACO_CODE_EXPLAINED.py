@@ -1,4 +1,4 @@
-g"""
+"""
 ACO CODE — COPY/PASTE STUDY VERSION
 Based on Section 5 of smart-waste-management.py.
 
