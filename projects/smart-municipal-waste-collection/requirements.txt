@@ -1,0 +1,9 @@
+numpy
+pandas
+openpyxl
+joblib
+scikit-learn
+matplotlib
+streamlit
+
+[executed on device: wahdans-MacBook-Air.local (c256ef3f-77ab-4c39-9287-ae133c8606e0)]
