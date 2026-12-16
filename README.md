@@ -1,45 +1,59 @@
 # Ahmed Wahdan
 
-**Computer & Data Science Student at Alexandria University | Aspiring Software Developer**
+**Computer & Data Science Student · Aspiring Software Developer**  
+Alexandria University · Alexandria, Egypt
 
-I'm a Computer and Data Science student interested in building useful software, solving technical problems, and developing a strong foundation in software engineering.
+I build software to solve practical problems and enjoy working across algorithms, databases, and application development. I'm developing my skills through university coursework and independent projects, with a particular interest in backend and full-stack engineering.
 
-I work with **Python, C++, Java, JavaScript, and SQL**. My interests span backend and full-stack development, databases, algorithms, and practical application development. I use academic and independent projects to turn concepts into working software and keep improving how I design, implement, test, and explain my work.
+[LinkedIn](https://www.linkedin.com/in/ahmed-haytham-wahdan-626272358/) · [Email](mailto:ahmedhaythamwahdan@gmail.com) · [GitHub](https://github.com/ahmedhaythamwahdan-create)
+
+---
 
 ## Technical Skills
 
-| Area | Technologies |
+| Category | Skills |
 |---|---|
-| Programming | Python · C++ · Java · JavaScript |
-| Databases | SQL · MySQL |
-| Version control | Git · GitHub |
-| Development environment | Visual Studio Code |
+| Languages | Python, C++, Java, JavaScript, SQL |
+| Databases | MySQL, relational database design, SQL queries |
+| Tools | Git, GitHub, Visual Studio Code, Godot |
+| Interests | Backend & full-stack development, algorithms, database systems, applied AI |
 
-## Areas of Interest
+## Featured Projects
 
-- Software engineering and application development
-- Backend and full-stack development
-- REST APIs and database-driven applications
-- Data structures, algorithms, and optimization
-- Artificial intelligence and applied computing
+### Event & Ticket Booking System
+**University team project · MySQL 8 · InnoDB**
 
-## Selected Work
+A database project designed around event and ticket booking workflows. I was responsible for the transaction-related SQL operations script as part of a five-person team.
 
-I'm building this portfolio around practical projects that demonstrate implementation, problem-solving, and clear technical documentation. Projects will be featured here as their code, setup instructions, and demonstrations are ready.
+**Focus:** relational data, SQL operations, and transaction handling.
 
-## What I Value
+### El Mahrousa
+**Independent game project · Godot · Blender**
 
-- Writing readable, maintainable code
-- Understanding the problem before choosing a solution
-- Testing and documenting software
-- Learning through building and iteration
-- Collaborating and communicating technical decisions clearly
+An Alexandria-inspired 3D open-world game project. The goal is to build a recognizable city environment and develop the game iteratively, starting with the main island and core world.
 
-## Connect
+**Status:** In development.
 
-- **LinkedIn:** [Ahmed Wahdan](https://www.linkedin.com/in/ahmed-haytham-wahdan-626272358/)
-- **Email:** [ahmedhaythamwahdan@gmail.com](mailto:ahmedhaythamwahdan@gmail.com)
-- **GitHub:** [@ahmedhaythamwahdan-create](https://github.com/ahmedhaythamwahdan-create)
+### Ant Colony Optimization (ACO)
+**Academic algorithm project**
+
+An academic implementation exploring Ant Colony Optimization and its role in solving optimization problems. My work included understanding the algorithm's key stages and explaining the implementation.
+
+**Focus:** algorithm flow, optimization concepts, and code comprehension.
+
+> Project source code and technical documentation will be linked here as each repository is reviewed and prepared for publication.
+
+## Currently Developing
+
+- Stronger software engineering fundamentals and clean-code practices
+- Backend development, APIs, and database-driven applications
+- Data structures, algorithms, and problem-solving
+- Testing, documentation, and version control workflows
+
+## Education
+
+**B.Sc. studies in Computer & Data Science**  
+Alexandria University · Faculty of Computer and Data Science
 
 ---
 
