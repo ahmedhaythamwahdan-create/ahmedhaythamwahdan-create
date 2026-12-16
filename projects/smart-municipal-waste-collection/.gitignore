@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local data and generated outputs
+pipeline_outputs/
+*.xlsx
+*.xls
+*.csv
+*.joblib
+*.pkl
+*.keras
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
