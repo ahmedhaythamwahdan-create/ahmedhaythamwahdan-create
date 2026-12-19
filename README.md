@@ -1,9 +1,8 @@
 # Ahmed Wahdan
 
-**Computer & Data Science Student · Aspiring Software Developer**  
-Alexandria University · Alexandria, Egypt
+**Intelligent Systems Undergraduate | Alexandria University — Faculty of Computer & Data Science**
 
-I build software to solve practical problems and enjoy working across algorithms, databases, and application development. I'm developing my skills through university coursework and independent projects, with a particular interest in backend and full-stack engineering.
+I build practical software projects across applied AI, optimisation, web and iOS development, databases, and 3D interactive environments. I enjoy turning ideas into working prototypes, documenting what is implemented, and testing the result.
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-haytham-wahdan-626272358/) · [Email](mailto:ahmedhaythamwahdan@gmail.com) · [GitHub](https://github.com/ahmedhaythamwahdan-create)
 
@@ -11,59 +10,63 @@ I build software to solve practical problems and enjoy working across algorithms
 
 ## Technical Skills
 
-| Category | Skills |
+| Area | Technologies |
 |---|---|
-| Languages | Python, C++, Java, JavaScript, SQL |
-| Databases | MySQL, relational database design, SQL queries |
-| Tools | Git, GitHub, Visual Studio Code, Godot |
-| Interests | Backend & full-stack development, algorithms, database systems, applied AI |
+| Programming | Python, C++, Java, JavaScript, SQL, Swift |
+| Data & optimisation | NumPy, Pandas, SciPy, statistical analysis, ANN, Genetic Algorithms, Ant Colony Optimization |
+| Web & databases | JavaScript UI development, FastAPI, Streamlit, MySQL, SQLite |
+| iOS & interactive development | SwiftUI, MapKit, Godot, Blender |
+| Tools | Git, GitHub, VS Code, Claude Code, Codex |
 
-## Featured Projects
+## Selected Projects
+
+### Smart Municipal Waste Management
+**Individual web interface + academic optimisation project · JavaScript, Python, ANN, GA, ACO**
+
+Developed and published a JavaScript-based interface for a smart waste-management project. The related academic implementation explores a three-stage workflow: neural-network waste-demand estimation, Genetic Algorithm truck assignment, and Ant Colony Optimization route planning.
+
+- [Open the live web demo](https://smart-waste-management.fastapicloud.dev)
+- [View the project source and technical notes](projects/smart-municipal-waste-collection/README.md)
+
+### Gymmy — Fitness & Social Platform
+**iOS prototype · SwiftUI, MapKit · Private repository**
+
+An iOS fitness platform focused on gym discovery, community occupancy reporting, workout tracking, and connecting gym-goers with local gyms. The current simulator-tested prototype includes a home dashboard, local gym discovery in the Smouha pilot area, map/list browsing, gym details, local occupancy reports, and workout history.
+
+**Current scope:** offline prototype. Authentication, cloud synchronisation, and multi-user occupancy are not yet implemented.
+
+### El Mahrousa — Alexandria-Inspired Open-World Game
+**Godot 4.7.2, Blender · Private repository**
+
+A 3D open-world game inspired by Alexandria, Egypt. The project includes a four-island world redesign, data-driven roads and landmarks, terrain and bridge prototypes, environmental assets, NPC prototypes, and tram routes. It remains an active development project; the full world, simulation, and gameplay systems are not yet release-ready.
+
+### AI Lead Responder
+**FastAPI, Gemini, SQLite, WhatsApp Cloud API · Private repository**
+
+A bilingual Arabic/English AI assistant concept for business enquiries. It uses a business knowledge base to answer relevant questions, qualify leads, offer appointment slots, and hand conversations to a human when needed. The demo includes a customer chat experience and an owner dashboard for reviewing and handling leads.
 
 ### Event & Ticket Booking System
-**University team project · MySQL 8 · InnoDB**
+**University team project · MySQL 8, InnoDB**
 
-A relational database for event publishing, ticket tiers, bookings, inventory, and reporting. My assigned contribution was the transactional operations script, including multi-step workflows, error handling, and rollback demonstrations.
+A relational database for event publishing, ticket tiers, bookings, inventory, and reporting. My assigned contribution focused on transactional booking operations, inventory updates, error handling, COMMIT, ROLLBACK, and SAVEPOINT.
 
-[View project files and setup notes](projects/event-ticket-booking-system/README.md)
+[View the project files and contribution notes](projects/event-ticket-booking-system/README.md)
 
-**Focus:** relational modelling, SQL, ACID transactions, savepoints, and data integrity.
+### Spam SMS Length Analysis
+**Probability & Statistics II team project · Python, Pandas, NumPy, SciPy, Matplotlib**
 
-### El Mahrousa
-**Independent game project · Godot · Blender**
+Analysed 747 spam SMS messages from the UCI dataset using descriptive statistics, outlier detection, normal-model parameter estimation, and a 95% confidence interval. My contribution included report writing, the conclusion, and the presentation.
 
-An Alexandria-inspired 3D open-world game project. The goal is to build a recognizable city environment and develop the game iteratively, starting with the main island and core world.
-
-**Status:** In development.
-
-### Smart Municipal Waste Collection System
-**Academic software project · Python · NumPy · Pandas · Streamlit**
-
-An Alexandria-focused simulation combining neural-network demand estimation, Genetic Algorithm truck assignment, and Ant Colony Optimization route planning. Includes a Streamlit dashboard, CLI pipeline, reproducible runs, and algorithm comparisons. My technical focus included understanding and explaining the ACO routing implementation.
-
-[View source code, setup guide, and project limitations](projects/smart-municipal-waste-collection/README.md)
-
-**Focus:** Python, optimization algorithms, data processing, algorithm evaluation, and application development.
-
-### El Mahrousa
-**Independent game project · Godot · Blender**
-
-An Alexandria-inspired 3D open-world game in active development. The current work focuses on building the main island and improving terrain, environment rendering, and the core world.
-
-**Status:** In development; source publication will follow after the project structure and assets are reviewed for release.
-
-## Currently Developing
-
-- Stronger software engineering fundamentals and clean-code practices
-- Backend development, APIs, and database-driven applications
-- Data structures, algorithms, and problem-solving
-- Testing, documentation, and version control workflows
+---
 
 ## Education
 
 **B.Sc. studies in Computer & Data Science**  
-Alexandria University · Faculty of Computer and Data Science
+Alexandria University — Faculty of Computer & Data Science  
+**Intelligent Systems Program**
+
+I am developing foundations in programming, computing systems, mathematics and statistics, data science, and artificial intelligence, with an emphasis on applying intelligent methods to practical problems.
 
 ---
 
-*Always learning. Always building. Always improving.*
+*Building, testing, documenting, and improving one project at a time.*
