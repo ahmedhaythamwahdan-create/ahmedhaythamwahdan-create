@@ -2,9 +2,21 @@
 
 **Intelligent Systems Undergraduate | Alexandria University — Faculty of Computer & Data Science**
 
-I build practical software projects across applied AI, optimisation, web and iOS development, databases, and 3D interactive environments. I enjoy turning ideas into working prototypes, documenting what is implemented, and testing the result.
+I design and ship practical software across **applied AI**, **full-stack web**, **WhatsApp automation**, **iOS**, **databases**, and **3D interactive environments** — from architecture and security hardening to automated testing and live deployment.
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-haytham-wahdan-626272358/) · [Email](mailto:ahmedhaythamwahdan@gmail.com) · [GitHub](https://github.com/ahmedhaythamwahdan-create)
+
+---
+
+## Live Demos & Shipped Highlights
+
+| Project | Stack | Status / Live Link |
+|---|---|---|
+| **FormuCost AI** | Cloudflare Workers, SQLite Durable Objects, Argon2id, Gemini Vision API | [Live App](https://app.formucost.workers.dev) *(licensed login)* · Private repo |
+| **AI Enquiry Assistant** | FastAPI, Gemini, SQLite, WhatsApp Cloud API, HTML/JS | [Landing Page](https://ahmedhaythamwahdan-create.github.io/ai-enquiry-assistant/) · Private repo |
+| **IGCSE Science WhatsApp Bot** | FastAPI, Gemini, SQLite, Google Sheets API, Meta Cloud API | [Interactive Demo](https://dr-sohile-science-bot.fastapicloud.dev/demo) *(sample data)* · Private repo |
+| **Dental Clinic WhatsApp Bot** | FastAPI, Gemini, SQLite, Google Sheets API, Meta Cloud API | [Interactive Demo](https://dentalite-clinic-bot.fastapicloud.dev/demo) *(sample data)* · Private repo |
+| **Smart Municipal Waste Management** | JavaScript, Python, ANN, GA, ACO | [Live Web Demo](https://smart-waste-management.fastapicloud.dev) · [Source](projects/smart-municipal-waste-collection/README.md) |
 
 ---
 
@@ -12,61 +24,94 @@ I build practical software projects across applied AI, optimisation, web and iOS
 
 | Area | Technologies |
 |---|---|
-| Programming | Python, C++, Java, JavaScript, SQL, Swift |
-| Data & optimisation | NumPy, Pandas, SciPy, statistical analysis, ANN, Genetic Algorithms, Ant Colony Optimization |
-| Web & databases | JavaScript UI development, FastAPI, Streamlit, MySQL, SQLite |
-| iOS & interactive development | SwiftUI, MapKit, Godot, Blender |
-| Tools | Git, GitHub, VS Code, Claude Code, Codex |
+| Languages | Python, JavaScript, SQL, Swift, C++, Java |
+| AI & Automation | Gemini API (text & vision OCR), WhatsApp Cloud API, bilingual/trilingual NLP (EN / Egyptian Arabic / Franco-Arabic), prompt-injection guards, tool-calling agents |
+| Backend & Edge | FastAPI, Cloudflare Workers, SQLite Durable Objects, Argon2id auth, session/device locking, Google Sheets API |
+| Frontend & Mobile | HTML/CSS/JavaScript (EN/AR RTL), SwiftUI, MapKit |
+| Data & Optimisation | NumPy, Pandas, SciPy, Matplotlib, ANN, Genetic Algorithms, Ant Colony Optimization |
+| Databases | MySQL 8 (InnoDB, transactions), SQLite |
+| 3D & Interactive | Godot 4, Blender, PBR workflows, AnimationTree, PhantomCamera |
+| Testing & Tooling | pytest, automated browser/security test suites, Git, GitHub, Wrangler, FastAPI Cloud |
 
-## Selected Projects
+---
+
+## Featured Projects
+
+### FormuCost AI — Licensed Web App
+**Cloudflare Workers · SQLite Durable Objects · Argon2id · Gemini Vision API · Private repository**
+
+A deployed commercial web application for product costing and receipt scanning, engineered for single-license access control and reliable cloud persistence.
+
+- **Security & licensing:** Argon2id password hashing, 1-device / 1-session enforcement, admin token stored exclusively in macOS Keychain, and automatic account snapshots/backups via CLI admin tooling.
+- **AI receipt OCR:** Server-side Gemini Vision proxy extracts line items and totals directly from receipt photos (verified live).
+- **Verification:** Passed **14/14** security tests and **237/237** browser tests.
+- **Live:** [app.formucost.workers.dev](https://app.formucost.workers.dev) *(account-gated; licensed production deployment)*
+
+### AI Lead Responder & Client Kit
+**FastAPI · Gemini · SQLite · WhatsApp Cloud API · Private repository**
+
+A bilingual Arabic/English AI assistant platform built for service businesses to answer enquiries around the clock, qualify leads, book appointments, and escalate to a human owner dashboard.
+
+- **Key engineering:** Per-turn EN ↔ AR language switching with server-side reply language enforcement, multi-client webhook routing with signature verification, backup LLM fallback, email alerts, web embed widget, and an owner dashboard for reviewing leads.
+- **Public landing page:** [ahmedhaythamwahdan-create.github.io/ai-enquiry-assistant](https://ahmedhaythamwahdan-create.github.io/ai-enquiry-assistant/)
+
+### Trilingual WhatsApp AI Booking Bots
+**FastAPI · Gemini · SQLite · Google Sheets API · Meta Cloud API · Private repositories**
+
+Reusable WhatsApp Cloud API booking architecture adapted for two real-world service verticals — **IGCSE Science Tutoring** and **Dental Clinic Triage & Booking** — complete with interactive browser `/demo` UIs that run without external credentials.
+
+- **Trilingual flow:** Detects and responds naturally in **English**, **Egyptian Arabic (العامية المصرية)**, and **Franco-Arabic**.
+- **Reliability & safety:** Zero-hallucination lookups strictly from tool calls against SQLite / Google Sheets, atomic seat/slot reservation with `asyncio.Lock`, `Africa/Cairo` scheduling, `wamid` idempotency, 20 msg/min per-phone rate limiting, prompt-injection refusal, and immediate escalation/triage flags (e.g., urgent dental pain).
+- **Verification:** **31/31** pytest tests (IGCSE bot) and **29/29** pytest tests (Dental clinic bot), plus live interactive demos with `dry_run` alerts.
+- **Live demos:** [IGCSE Science Bot Demo](https://dr-sohile-science-bot.fastapicloud.dev/demo) · [Dental Clinic Bot Demo](https://dentalite-clinic-bot.fastapicloud.dev/demo) *(sample prices & schedules)*
+
+### Gymmy — Fitness & Social iOS App
+**SwiftUI · MapKit · Arabic/RTL · Private repository**
+
+An iOS fitness prototype focused on gym discovery, community occupancy reporting, workout tracking, and local gym connection.
+
+- **Implemented features:** Smouha pilot-area MapKit discovery, map/list browsing, Discover filters, exercise search & descriptions, workout timers, body metrics tracking, workout history, and Arabic/RTL UI with Settings.
+- **Current scope:** Offline simulator-tested prototype; authentication, cloud sync, and multi-user live occupancy are not yet implemented.
+
+### El Mahrousa — Alexandria-Inspired 3D Open-World Game
+**Godot 4 · Blender · Private repository**
+
+A 3D open-world game prototype inspired by Alexandria, Egypt, featuring a four-island archipelago layout, data-driven roads and landmarks, terrain/bridges, and street life systems.
+
+- **Recent milestone (Human Overhaul):** 35 Rocketbox MIT humans, police `AnimationTree`, `PhantomCamera` arrest cutscene, surrender reset, grounded rideable trams, 6 ahwas, and 2K city PBR assets.
+- **Current scope:** Active development prototype; full world, simulation, and gameplay systems are not yet release-ready.
+
+---
+
+## Academic & Open-Source Projects
 
 ### Smart Municipal Waste Management
 **Individual web interface + academic optimisation project · JavaScript, Python, ANN, GA, ACO**
 
-Developed and published a JavaScript-based interface for a smart waste-management project. The related academic implementation explores a three-stage workflow: neural-network waste-demand estimation, Genetic Algorithm truck assignment, and Ant Colony Optimization route planning.
+Built and deployed a JavaScript web interface for a smart waste-management project. The accompanying academic implementation explores a three-stage workflow: neural-network waste-demand estimation, Genetic Algorithm truck assignment, and Ant Colony Optimization route planning.
 
 - [Open the live web demo](https://smart-waste-management.fastapicloud.dev)
-- [View the project source and technical notes](projects/smart-municipal-waste-collection/README.md)
-
-### Gymmy — Fitness & Social Platform
-**iOS prototype · SwiftUI, MapKit · Private repository**
-
-An iOS fitness platform focused on gym discovery, community occupancy reporting, workout tracking, and connecting gym-goers with local gyms. The current simulator-tested prototype includes a home dashboard, local gym discovery in the Smouha pilot area, map/list browsing, gym details, local occupancy reports, and workout history.
-
-**Current scope:** offline prototype. Authentication, cloud synchronisation, and multi-user occupancy are not yet implemented.
-
-### El Mahrousa — Alexandria-Inspired Open-World Game
-**Godot 4.7.2, Blender · Private repository**
-
-A 3D open-world game inspired by Alexandria, Egypt. The project includes a four-island world redesign, data-driven roads and landmarks, terrain and bridge prototypes, environmental assets, NPC prototypes, and tram routes. It remains an active development project; the full world, simulation, and gameplay systems are not yet release-ready.
-
-### AI Lead Responder
-**FastAPI, Gemini, SQLite, WhatsApp Cloud API · Private repository**
-
-A bilingual Arabic/English AI assistant concept for business enquiries. It uses a business knowledge base to answer relevant questions, qualify leads, offer appointment slots, and hand conversations to a human when needed. The demo includes a customer chat experience and an owner dashboard for reviewing and handling leads.
+- [View project source and technical notes](projects/smart-municipal-waste-collection/README.md)
 
 ### Event & Ticket Booking System
 **University team project · MySQL 8, InnoDB**
 
-A relational database for event publishing, ticket tiers, bookings, inventory, and reporting. My assigned contribution focused on transactional booking operations, inventory updates, error handling, COMMIT, ROLLBACK, and SAVEPOINT.
+Relational database for event publishing, ticket tiers, bookings, inventory, and reporting. My contribution focused on transactional booking operations, inventory updates, error handling, `COMMIT`, `ROLLBACK`, and `SAVEPOINT`.
 
-[View the project files and contribution notes](projects/event-ticket-booking-system/README.md)
+- [View project files and contribution notes](projects/event-ticket-booking-system/README.md)
 
 ### Spam SMS Length Analysis
 **Probability & Statistics II team project · Python, Pandas, NumPy, SciPy, Matplotlib**
 
-Analysed 747 spam SMS messages from the UCI dataset using descriptive statistics, outlier detection, normal-model parameter estimation, and a 95% confidence interval. My contribution included report writing, the conclusion, and the presentation.
+Analysed 747 spam SMS messages from the UCI dataset using descriptive statistics, outlier detection, normal-model parameter estimation, and a 95% confidence interval. Contributed to report writing, the conclusion, and the presentation.
 
 ---
 
 ## Education
 
-**B.Sc. studies in Computer & Data Science**  
-Alexandria University — Faculty of Computer & Data Science  
-**Intelligent Systems Program**
-
-I am developing foundations in programming, computing systems, mathematics and statistics, data science, and artificial intelligence, with an emphasis on applying intelligent methods to practical problems.
+**B.Sc. in Computer & Data Science (Intelligent Systems Program)**  
+Alexandria University — Faculty of Computer & Data Science
 
 ---
 
-*Building, testing, documenting, and improving one project at a time.*
+*Building, testing, documenting, and shipping practical software one project at a time.*
