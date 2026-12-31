@@ -12,10 +12,10 @@ I design and ship practical software across **applied AI**, **full-stack web**, 
 
 | Project | Stack | Status / Live Link |
 |---|---|---|
-| **AI Engineer Lab (Interactive Portfolio)** | HTML/CSS/JS, FastAPI, Pydantic v2, GitHub Pages | [Live Interactive Lab](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/) · [Source](https://github.com/ahmedhaythamwahdan-create/ai-engineer-lab) |
-| **AI Lead Research & Qualification Pipeline** *(Flagship)* | FastAPI, Pydantic v2, SQLite, SSRF-safe URL Researcher, Tool Calling | [Public Repo](https://github.com/ahmedhaythamwahdan-create/ai-lead-pipeline) · [Try Live](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/) |
-| **LLM Evaluation Harness** *(Flagship)* | Python CLI, pytest, 7-Param Weighted Rubric, CI Exit Gates | [Public Repo](https://github.com/ahmedhaythamwahdan-create/llm-eval-harness) · [Try Live](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/) |
-| **Bilingual (EN/AR) RAG Assistant** | FastAPI, Arabic Normalization, TF-IDF + Char N-grams, Guardrails | [Public Repo](https://github.com/ahmedhaythamwahdan-create/bilingual-rag-assistant) · [Try Live](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/) |
+| **Prompt Coach Studio (`ai-engineer-lab`)** | HTML/CSS/JS, 3-Tier Model Router, Token X-Ray Diff, Loop Rescue, GitHub Pages | [Live Interactive App](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/) · [Source](https://github.com/ahmedhaythamwahdan-create/ai-engineer-lab) |
+| **AI Lead Research & Qualification Pipeline** *(Flagship)* | FastAPI, Pydantic v2, SQLite, SSRF-safe URL Researcher, Tool Calling | [Public Repo](https://github.com/ahmedhaythamwahdan-create/ai-lead-pipeline) |
+| **LLM Evaluation Harness & Prompt Optimizer** *(Flagship)* | Python CLI, pytest, 7-Param Weighted Rubric, Platform Optimizer, CI Gates | [Public Repo](https://github.com/ahmedhaythamwahdan-create/llm-eval-harness) · [Try Prompt Coach](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/) |
+| **Bilingual (EN/AR) RAG Assistant** | FastAPI, Arabic Normalization, TF-IDF + Char N-grams, Guardrails | [Public Repo](https://github.com/ahmedhaythamwahdan-create/bilingual-rag-assistant) |
 | **FormuCost AI** | Cloudflare Workers, SQLite Durable Objects, Argon2id, Gemini Vision API | [Live App](https://app.formucost.workers.dev) *(licensed login)* · Private repo |
 | **AI Enquiry Assistant** | FastAPI, Gemini, SQLite, WhatsApp Cloud API, HTML/JS | [Landing Page](https://ahmedhaythamwahdan-create.github.io/ai-enquiry-assistant/) · Private repo |
 | **IGCSE Science WhatsApp Bot** | FastAPI, Gemini, SQLite, Google Sheets API, Meta Cloud API | [Interactive Demo](https://dr-sohile-science-bot.fastapicloud.dev/demo) *(sample data)* · Private repo |
@@ -56,7 +56,8 @@ A B2B lead research and qualification engine that turns public company URLs or n
 A lightweight evaluation harness that grades LLM prompts against a golden EN/AR support triage dataset using a **7-parameter weighted rubric** (`Category Acc 25%`, `Priority Acc 20%`, `Valid JSON 15%`, `Schema Complete 15%`, `Enum Valid / No Hallucination 10%`, `Language Match 10%`, `Summary Concise 5%`) and blocks bad prompt changes in CI via `--fail-below`.
 
 - **Measured regression benchmark (16 EN/AR tickets):** Improved pass rate from **31.2%** (`v1_naive`, weighted `74.1%`) to **93.8%** (`v2_structured`, weighted **`98.4%`**), reaching **100.0%** valid JSON, schema completeness, enum validity, language preservation, and conciseness at `p95 = 0.005 ms` (local simulator).
-- **Verification & Live Demo:** **4/4** pytest tests passing · [Repo](https://github.com/ahmedhaythamwahdan-create/llm-eval-harness) · [Try in AI Engineer Lab](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/)
+- **Platform Prompt Optimizer & Studio (`harness/optimizer.py` + [Live Prompt Coach](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/)):** Evaluates prompts for **Claude Code**, **Google Antigravity**, **OpenAI Codex**, **Claude**, **Gemini**, and **ChatGPT** with a 3-tier model router (`Claude 5.5/5.6`, `Gemini 3.5/4`, `GPT-6`), Token X-Ray Diff, Live 3-Tier Cost Simulator, Retry-Loop Rescue mode, Slash/Skill `.md` exporter, persistent memory, shareable `?p=` links, Quick-Launch (bookmarklet / VS Code task / CLI alias), and optional BYOK rewrites.
+- **Verification & Live Demo:** **7/7** pytest tests passing · [Repo](https://github.com/ahmedhaythamwahdan-create/llm-eval-harness) · [Try Prompt Coach](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/)
 
 ### Bilingual (EN/AR) Policy & FAQ RAG Assistant *(Public Repo)*
 **FastAPI · Heading-Aware Chunking · Arabic Normalization · Guardrails · RTL/LTR Web UI**
