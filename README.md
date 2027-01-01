@@ -12,10 +12,10 @@ I design and ship practical software across **applied AI**, **full-stack web**, 
 
 | Project | Stack | Status / Live Link |
 |---|---|---|
-| **Prompt Coach Studio (`ai-engineer-lab`)** | HTML/CSS/JS, 3-Tier Model Router, Token X-Ray Diff, Loop Rescue, GitHub Pages | [Live Interactive App](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/) · [Source](https://github.com/ahmedhaythamwahdan-create/ai-engineer-lab) |
-| **AI Lead Research & Qualification Pipeline** *(Flagship)* | FastAPI, Pydantic v2, SQLite, SSRF-safe URL Researcher, Tool Calling | [Public Repo](https://github.com/ahmedhaythamwahdan-create/ai-lead-pipeline) |
-| **LLM Evaluation Harness & Prompt Optimizer** *(Flagship)* | Python CLI, pytest, 7-Param Weighted Rubric, Platform Optimizer, CI Gates | [Public Repo](https://github.com/ahmedhaythamwahdan-create/llm-eval-harness) · [Try Prompt Coach](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/) |
-| **Bilingual (EN/AR) RAG Assistant** | FastAPI, Arabic Normalization, TF-IDF + Char N-grams, Guardrails | [Public Repo](https://github.com/ahmedhaythamwahdan-create/bilingual-rag-assistant) |
+| **Prompt Coach (`ai-engineer-lab`)** | HTML/CSS/JS, rule-based prompt rewriter, GitHub Pages | [Live app](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/) · [Source](https://github.com/ahmedhaythamwahdan-create/ai-engineer-lab) |
+| **AI Lead Research & Qualification Pipeline** | FastAPI, Pydantic v2, SQLite, safe website crawler, optional model scoring | [Public Repo](https://github.com/ahmedhaythamwahdan-create/ai-lead-pipeline) |
+| **LLM Evaluation Harness** | Python CLI, pytest, weighted rubric, English and Arabic-dialect tickets | [Public Repo](https://github.com/ahmedhaythamwahdan-create/llm-eval-harness) |
+| **Bilingual (EN/AR) RAG Assistant** | FastAPI, Arabic normalization, keyword or embedding retrieval | [Public Repo](https://github.com/ahmedhaythamwahdan-create/bilingual-rag-assistant) |
 | **FormuCost AI** | Cloudflare Workers, SQLite Durable Objects, Argon2id, Gemini Vision API | [Live App](https://app.formucost.workers.dev) *(licensed login)* · Private repo |
 | **AI Enquiry Assistant** | FastAPI, Gemini, SQLite, WhatsApp Cloud API, HTML/JS | [Landing Page](https://ahmedhaythamwahdan-create.github.io/ai-enquiry-assistant/) · Private repo |
 | **IGCSE Science WhatsApp Bot** | FastAPI, Gemini, SQLite, Google Sheets API, Meta Cloud API | [Interactive Demo](https://dr-sohile-science-bot.fastapicloud.dev/demo) *(sample data)* · Private repo |
@@ -29,7 +29,7 @@ I design and ship practical software across **applied AI**, **full-stack web**, 
 | Area | Technologies |
 |---|---|
 | Languages | Python, JavaScript, SQL, Swift, C++, Java |
-| AI & Applied LLM Engineering | RAG (chunking, citations, Arabic normalization, hybrid TF-IDF/n-grams), LLM Evaluation & Regression Harnesses (weighted rubrics, CI gates, p95 latency, cost/1k tracking), Structured Outputs (Pydantic v2 / JSON Schema), Tool Calling & Traceability, Prompt-Injection & Relevance Guardrails, Gemini API (text & vision OCR), WhatsApp Cloud API, bilingual/trilingual NLP (EN / Egyptian Arabic / Franco-Arabic) |
+| AI & Applied LLM Engineering | RAG (chunking, citations, Arabic normalization, TF-IDF/n-grams, embeddings), LLM evaluation harnesses (weighted rubrics, CI gates, latency and cost tracking), Structured Outputs (Pydantic v2 / JSON Schema), Tool Calling & Traceability, Relevance and injection checks, Gemini API (text & vision OCR), WhatsApp Cloud API, bilingual/trilingual NLP (EN / Egyptian Arabic / Franco-Arabic) |
 | Backend, Security & Edge | FastAPI, Cloudflare Workers, SQLite Durable Objects, Argon2id auth, SSRF-safe URL crawling & HTML parsing, session/device locking, Google Sheets API |
 | Frontend & Mobile | HTML/CSS/JavaScript (EN/AR RTL), SwiftUI, MapKit |
 | Data & Optimisation | NumPy, Pandas, SciPy, Matplotlib, ANN, Genetic Algorithms, Ant Colony Optimization |
@@ -41,31 +41,20 @@ I design and ship practical software across **applied AI**, **full-stack web**, 
 
 ## Featured Projects
 
-### AI Lead Research & Qualification Pipeline *(Flagship — Public Repo)*
-**FastAPI · Pydantic v2 · SQLite · SSRF-Safe URL Researcher · Tool Calling · pytest**
+### AI Lead Research & Qualification Pipeline *(Public Repo)*
+**FastAPI · Pydantic v2 · SQLite · pytest**
 
-A B2B lead research and qualification engine that turns public company URLs or notes into strict, validated JSON records with a **6-parameter weighted grading rubric (0–100 + Grades A–D)**, disqualification risk flags, recommended outreach channel, and inspectable tool-call traces.
+Reads a company's public website, scores the lead across six weighted parameters and keeps a trace of each step. Scoring uses keyword rules by default, or Gemini/OpenAI when a key is set. Website fetching is protected against requests to private networks. [Repo](https://github.com/ahmedhaythamwahdan-create/ai-lead-pipeline)
 
-- **Public URL researcher (`POST /api/leads/research`):** Safely crawls public pages (`/`, `/about`, `/team`, `/careers`) with SSRF protection (blocking localhost/private IPs) to extract social links, tech stack clues, hiring/buying-intent snippets, and publicly listed decision makers (`schema.org` JSON-LD / team HTML).
-- **Compliant social discovery:** Never scrapes behind login walls or fabricates names — pairs public HTML extraction with **one-click Google X-Ray search links** for LinkedIn decision makers and social intent posts, plus an optional `TAVILY_API_KEY` hook.
-- **Verification & Live Demo:** **6/6** pytest tests passing · [Repo](https://github.com/ahmedhaythamwahdan-create/ai-lead-pipeline) · [Try in AI Engineer Lab](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/)
+### LLM Evaluation Harness *(Public Repo)*
+**Python CLI · pytest · CI quality gate**
 
-### LLM Evaluation Harness & Prompt Regression Tester *(Flagship — Public Repo)*
-**Python CLI · pytest · JSON Schema Grading · Cost/1k Estimator · CI Quality Gates**
-
-A lightweight evaluation harness that grades LLM prompts against a golden EN/AR support triage dataset using a **7-parameter weighted rubric** (`Category Acc 25%`, `Priority Acc 20%`, `Valid JSON 15%`, `Schema Complete 15%`, `Enum Valid / No Hallucination 10%`, `Language Match 10%`, `Summary Concise 5%`) and blocks bad prompt changes in CI via `--fail-below`.
-
-- **Measured regression benchmark (16 EN/AR tickets):** Improved pass rate from **31.2%** (`v1_naive`, weighted `74.1%`) to **93.8%** (`v2_structured`, weighted **`98.4%`**), reaching **100.0%** valid JSON, schema completeness, enum validity, language preservation, and conciseness at `p95 = 0.005 ms` (local simulator).
-- **Platform Prompt Optimizer & Studio (`harness/optimizer.py` + [Live Prompt Coach](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/)):** Evaluates prompts for **Claude Code**, **Google Antigravity**, **OpenAI Codex**, **Claude**, **Gemini**, and **ChatGPT** with a 3-tier model router (`Claude 5.5/5.6`, `Gemini 3.5/4`, `GPT-6`), Token X-Ray Diff, Live 3-Tier Cost Simulator, Retry-Loop Rescue mode, Slash/Skill `.md` exporter, persistent memory, shareable `?p=` links, Quick-Launch (bookmarklet / VS Code task / CLI alias), and optional BYOK rewrites.
-- **Verification & Live Demo:** **7/7** pytest tests passing · [Repo](https://github.com/ahmedhaythamwahdan-create/llm-eval-harness) · [Try Prompt Coach](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/)
+Grades model replies on support-ticket classification with a seven-part weighted rubric. Includes 150 tickets in English, standard, Egyptian and Gulf Arabic, and Franco-Arabic, and runs against Gemini or OpenAI. Model results are not published yet. [Repo](https://github.com/ahmedhaythamwahdan-create/llm-eval-harness)
 
 ### Bilingual (EN/AR) Policy & FAQ RAG Assistant *(Public Repo)*
-**FastAPI · Heading-Aware Chunking · Arabic Normalization · Guardrails · RTL/LTR Web UI**
+**FastAPI · Arabic normalization · citations · RTL/LTR web UI**
 
-Grounded English/Arabic RAG assistant with clickable inline citations (`[1]`, `[2]`), relevance-threshold refusal gates, prompt-injection blocking, and per-request token/cost/latency observability.
-
-- **Measured eval (20 EN/AR/refusal cases):** Tuned retrieval (headings + Arabic normalization + 3-char n-grams) lifted keyword accuracy from **94.1%** to **100.0%** with **100.0%** Hit@1 and refusal accuracy.
-- **Verification & Live Demo:** **9/9** pytest tests passing · [Repo](https://github.com/ahmedhaythamwahdan-create/bilingual-rag-assistant) · [Try in AI Engineer Lab](https://ahmedhaythamwahdan-create.github.io/ai-engineer-lab/)
+Answers from uploaded documents with citations and refuses low-relevance questions. On 18 deliberately hard questions, keyword retrieval answers 58% correctly; an embeddings option is included but not yet measured. [Repo](https://github.com/ahmedhaythamwahdan-create/bilingual-rag-assistant)
 
 ### FormuCost AI — Licensed Web App
 **Cloudflare Workers · SQLite Durable Objects · Argon2id · Gemini Vision API · Private repository**
